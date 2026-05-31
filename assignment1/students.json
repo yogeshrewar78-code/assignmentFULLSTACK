@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Yogesh",
+    "scores": [
+      85,
+      90,
+      78
+    ]
+  },
+  {
+    "name": "Rahul",
+    "scores": [
+      92,
+      88,
+      95
+    ]
+  },
+  {
+    "name": "Pankaj",
+    "scores": [
+      70,
+      75,
+      80
+    ]
+  }
+]
